@@ -9,7 +9,7 @@ An AI-powered movie plot analyzer and multilingual audio translator built as par
 - **Interactive UI** — Built with Gradio for a clean, modern web interface.
 
 ## Dataset
-This project uses the [CMU Movie Summary Corpus](http://www.cs.cmu.edu/~ark/personas/):
+This project uses the [CMU Movie Summary ](https://www.kaggle.com/datasets/msafi04/movies-genre-dataset-cmu-movie-summary):
 - `plot_summaries.txt`
 - `movie.metadata.tsv`
 
