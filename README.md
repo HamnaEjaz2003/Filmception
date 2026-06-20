@@ -1,6 +1,6 @@
 # 🎬 Filmception AI
 
-An AI-powered movie plot analyzer and multilingual audio translator built as part of the **Artificial Intelligence – Spring 2025** semester project.
+An AI-powered movie plot analyzer and multilingual audio translator built as part of the **Artificial Intelligence** semester project.
 
 ## Features
 - **Genre Prediction** — Paste any movie plot and the system predicts its genres using a TF-IDF + Logistic Regression multi-label classifier trained on 40,000+ movies.
