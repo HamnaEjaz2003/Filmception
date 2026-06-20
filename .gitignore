@@ -1,0 +1,26 @@
+# Ignore large data and generated files
+data/
+models/
+audio/
+
+# Temp files
+_temp_pdf/
+pdf_text.txt
+read_pdf.py
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
